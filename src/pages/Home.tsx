@@ -188,20 +188,20 @@ export default function Home() {
                         <ProjectCard
                             title="Portfolio"
                             image="./projects/portfolio2.png"
-                            tags={["ReactJS", "CSS", "TypeScript", "Vite"]}
+                            tags={["ReactJS", "Vite", "CSS", "TypeScript", "Motion"]}
                             repo="https://github.com/xbdrc/xbdrc.github.io"
                         />
                         <ProjectCard
                             title="MNIST"
                             image="./projects/mnist.png"
-                            tags={["ReactJS", "CSS", "TensorFlow", "Vite"]}
+                            tags={["ReactJS", "Vite", "CSS", "TensorFlow"]}
                             repo="https://github.com/xbdrc/mnist"
                             live="https://xbdrc.github.io/mnist"
                         />
                         <ProjectCard
                             title="Mobie"
                             image="./projects/mobie.png"
-                            tags={["ReactJS", "SCSS", "API"]}
+                            tags={["ReactJS", "Vite", "SCSS", "API"]}
                             repo="https://github.com/xbdrc/mobie"
                             live="https://xbdrc.github.io/mobie"
                         />
