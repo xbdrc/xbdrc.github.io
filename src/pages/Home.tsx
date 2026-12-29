@@ -126,8 +126,8 @@ export default function Home() {
                     variants={sectionVariants}
                 >
                     <div className="stack">
-                        <IconCard title="MongoDB" image="./icons/mongodb.png" />
-                        <IconCard title="Express" image="./icons/express.webp" />
+                        {/* <IconCard title="MongoDB" image="./icons/mongodb.png" /> */}
+                        {/* <IconCard title="Express" image="./icons/express.webp" /> */}
                         <IconCard title="ReactJS" image="./icons/reactjs.png" />
                         <IconCard title="NodeJS" image="./icons/nodejs.png" />
                         <IconCard title="JavaScript" image="./icons/js.png" />
@@ -164,6 +164,7 @@ export default function Home() {
                         title="Deep Learning Specialization @ Coursera"
                         timerange="2025"
                         about=""
+                        images={["./Coursera ZEKSV6LXDQ4Q.jpg", "./Coursera HKXTTP0S493I.jpg"]}
                     />
                 </Section>
                 <Section

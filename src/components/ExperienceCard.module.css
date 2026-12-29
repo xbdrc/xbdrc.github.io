@@ -44,6 +44,109 @@
     text-align: center;
 }
 
+.clickable {
+    cursor: pointer;
+}
+
+/* Modal: fixed size, centered */
+.modal {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    box-sizing: border-box;
+    width: min(90vw, 700px);
+    height: min(85vh, 600px);
+    max-width: none;
+    max-height: none;
+    overflow: hidden;
+    padding: 0;
+    border: none;
+    border-radius: 12px;
+    background: #1e1e1e;
+}
+
+.modal::backdrop {
+    background: rgba(0, 0, 0, 0.6);
+}
+
+.modalContent {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 1rem;
+}
+
+.close {
+    align-self: flex-end;
+    height: 2.5rem;
+    padding: 0 0.5rem;
+    background: transparent;
+    border: none;
+    color: #fff;
+    font-size: 1.5rem;
+}
+
+/* Images */
+.viewer {
+    position: relative;
+    height: calc(min(85vh, 600px) - 5rem);
+}
+
+.slide {
+    width: calc(min(90vw, 700px) - 2rem);
+    height: calc(min(85vh, 600px) - 5rem);
+    padding: 0;
+    border: none;
+    background: transparent;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.zoom {
+    position: absolute;
+    inset: 0;
+    z-index: 10;
+    display: block;
+    overflow: auto;
+    padding: 0;
+    border: none;
+    background: #1e1e1e;
+}
+
+.zoom img {
+    display: block;
+    width: 250%; /* zoom level */
+    max-width: none;
+}
+
+/* Cursors */
+.modal,
+.modal::backdrop,
+.modal * {
+    cursor: default !important;
+}
+
+.modal button,
+.modal button *,
+.modal :global(.carousel-arrow),
+.modal :global(.carousel-arrow) * {
+    cursor: pointer !important;
+}
+
+.modal button.slide,
+.modal button.slide * {
+    cursor: zoom-in !important;
+}
+
+.modal button.zoom,
+.modal button.zoom * {
+    cursor: zoom-out !important;
+}
+
 @media screen and (max-width: 1200px) {
     .experience {
         flex-direction: column;

@@ -54,7 +54,7 @@ export default function DevCard({ name, roles, image, location, github, linkedin
                 {image && <img className={styles.image} alt={name} src={image} />}
                 <span className={styles.name}>{name}</span>
                 <span className={styles.location}><FaLocationDot /> {location}</span>
-                <span className={styles.roles}>{roles.map((v, k) => <text>{v} {k != roles.length - 1 ? " | " : ""} </text>)}</span>
+                <span className={styles.roles}>{roles.map((v, k) => <text>{v} {k != roles.length - 1 ? " │ " : ""} </text>)}</span>
                 <div className={styles.socials}>
                     {github && <a href={"https://github.com/" + github} target='_blank' title='GitHub'><FaGithub /></a>}
                     {linkedin && <a href={"https://linkedin.com/in/" + linkedin} target='_blank' title='LinkedIn'><FaLinkedin /></a>}
